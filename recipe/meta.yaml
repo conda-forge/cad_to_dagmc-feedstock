@@ -1,5 +1,5 @@
 {% set name = "cad_to_dagmc" %}
-{% set version = "0.17.1" %}
+{% set version = "0.18.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 8d297c5bd024d706196932ff98ee61d1b711ea06cb718bf5663faba96242614e
+  sha256: 14f133146ae2f4ba2719aa800395f219cc7c6939253173582b81a124d12ceac8
 
 build:
   noarch: python
